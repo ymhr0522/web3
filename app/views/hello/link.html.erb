@@ -1,0 +1,10 @@
+My name is GeekSalon
+
+<%# #pathの指定（Prefixにpathをつけたものをパスという） %>
+<%= link_to 'トップページ', hello_index_path %> 
+<%= link_to'一覧表示',tweets_path%>
+
+<%# #画像をリンクにする.画像はassets/imaagesの中に入れて名前を揃える。image1のとこ %>
+<%= link_to hello_index_path do %>
+    <%= image_tag 'image1.png', class:"logo-image" %>
+<% end %>
